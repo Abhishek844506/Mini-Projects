@@ -1,0 +1,160 @@
+*{
+    margin: 0;
+    padding:0;
+    font-weight:700;
+}
+
+.main_box {
+    color: rgb(7, 7, 7);
+    background-image:url("photo.jpg");
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.main_box h1{
+    color: rgb(181, 177, 177);
+    text-shadow: 2px 2px 5px rgba(169, 169, 169, 0.548);
+    position: absolute;
+    top: 20px;
+    left: 150px;
+    font-family: "Merienda", cursive;
+  font-optical-sizing: auto;
+  font-weight: 1000;
+  font-style: normal;
+}
+
+.main_box h3{
+    color: rgb(133, 127, 127);
+    position: absolute;
+    top: 70px;
+    left: 150px;
+    font-family: "Merienda", cursive;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.btn_one i{
+    color: white;
+    font-size: 30px;
+    position: absolute;
+    top: 7px;
+    left: 15px;
+    line-height: 20px;
+    cursor: pointer;
+}
+
+.btn_one i:hover{
+    color: gray;
+}
+.sidebar_menu {
+    font-family: "Libre Baskerville", serif;
+    position: fixed;
+    left: -400px;
+    height: 100vh;
+    width: 300px;
+    background-color: rgba(3, 3, 3, 0.1);
+    box-shadow: 0 0 10px rgb(255, 255, 255, 0.5);
+}
+.sidebar_menu .logo{
+    position: absolute;
+    width: 100%;
+}
+.sidebar_menu .logo a{
+    text-decoration: none;
+    color: white;
+    position: absolute;
+    font-size: 25px;
+    left: 55px;
+}
+
+.sidebar_menu .logo a:hover{
+    font-size: 27px;
+}
+
+.sidebar_menu .menu{
+    position: absolute;
+    top: 40px;
+    width: 100%;
+    color: white;
+}
+
+.sidebar_menu .menu a,i{
+    text-decoration: none;
+    color: white;
+}
+
+.sidebar_menu .menu li{
+    margin: 2px;
+    padding: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+.sidebar_menu .menu ul{
+    list-style-type: none;
+}
+
+.sidebar_menu .btn_two i{
+    color: white;
+    font-size: 30px;
+    position: absolute;
+    left: 265px;
+    cursor: pointer;
+}
+.sidebar_menu .btn_two i:hover{
+    color: gray;
+}
+
+.sidebar_menu .menu i{
+    padding: 0 10px;
+}
+
+ .sidebar_menu .social_media{
+    position: absolute;
+    bottom: 10px;
+    left: 45px;
+    font-size: 30px;
+    letter-spacing: 10px;
+    color: white;
+    width: 100%;
+    opacity:1;
+}
+
+
+.sidebar_menu .social_media i:hover {
+    font-size:35px
+}
+
+.fa-youtube{
+    color: red;
+    opacity: 1;
+}
+
+.fa-facebook{
+    color: rgb(24, 119, 242);
+
+}
+
+.fa-square-instagram {
+    color: deeppink;
+}
+
+#check {
+    display: none;
+}
+
+.sidebar_menu .menu li:hover{
+    box-shadow: 5px 5px 10px gray;
+}
+
+#check:checked ~ .sidebar_menu{
+    transition: all 0.1s linear ;
+    left:0;
+    background-color:black;
+    opacity: 1;
+}
+
+#check:checked h1,h3{
+}
